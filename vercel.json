@@ -1,0 +1,8 @@
+{
+  "project": "mindmic-react",
+  "framework": "create-react-app",
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "outputDirectory": "build"
+}
+
